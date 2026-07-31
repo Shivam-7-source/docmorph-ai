@@ -163,7 +163,7 @@ This project is licensed under the MIT License.
 
 ## 💡 Author
 
-**Riteish**
-GitHub: https://github.com/riteish214
+**Shivam Gupta**
+GitHub:https://github.com/Shivam-7-source
 
 ---
